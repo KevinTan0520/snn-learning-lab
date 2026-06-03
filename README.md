@@ -8,7 +8,7 @@ This repository is a staged learning project for spiking neural networks (SNNs).
 SNN/
   requirements.txt
   SNN学习路线.md
-  SNN学习路线.pdf
+  SNN Learning Roadmap.md
   phase1/
     README_phase1.md
     phase1_mnist_data_check.py
@@ -60,4 +60,4 @@ Datasets are intentionally not committed. Scripts download or read datasets unde
 
 ## Notes
 
-The detailed Chinese learning notes are in `SNN学习路线.md` and `SNN学习路线.pdf`. Phase-specific explanations are available in each phase README.
+The detailed Chinese learning notes are in `SNN学习路线.md`, and the English translation is in `SNN Learning Roadmap.md`. Phase-specific explanations are available in each phase README.

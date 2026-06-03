@@ -1,0 +1,25 @@
+# SNN learning environment
+# Recommended conda base:
+#   conda create -n snn python=3.11 -y
+#   conda activate snn
+#   python -m pip install --upgrade pip
+#   python -m pip install -r requirements.txt
+
+--extra-index-url https://download.pytorch.org/whl/cu126
+
+torch==2.11.0+cu126
+torchvision==0.26.0+cu126
+torchaudio==2.11.0+cu126
+
+numpy>=1.26,<3
+scipy>=1.12
+matplotlib>=3.8
+pandas>=2.2
+scikit-learn>=1.4
+tqdm>=4.66
+tensorboard>=2.16
+jupyterlab>=4.1
+ipykernel>=6.29
+
+snntorch>=0.9
+spikingjelly>=0.0.0.0.14

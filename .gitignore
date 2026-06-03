@@ -1,0 +1,33 @@
+# Dataset caches and downloaded archives
+data/
+
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Jupyter and experiment logs
+.ipynb_checkpoints/
+runs/
+logs/
+
+# Model checkpoints and large generated training artifacts
+*.pt
+*.pth
+*.ckpt
+*.onnx
+
+# Local editor and OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
